@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rideautoaccept-website.vercel.app/sitemap.xml
